@@ -1,0 +1,173 @@
+[gd_scene format=3 uid="uid://6mjpiwbbbs6j"]
+
+[ext_resource type="Texture2D" uid="uid://ip1vrafskhip" path="res://5fedf8d7debaa-z_913.jpg.webp" id="1_6x30t"]
+[ext_resource type="Script" uid="uid://bp3fa1guu7pd1" path="res://control.gd" id="2_5xgbf"]
+[ext_resource type="Theme" uid="uid://be3ehmcpckptv" path="res://new_theme.tres" id="2_e0mif"]
+[ext_resource type="Texture2D" uid="uid://lnlvqmk0ivjy" path="res://Без имени.png" id="3_5xgbf"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_th4qr"]
+texture = ExtResource("3_5xgbf")
+
+[node name="5Fedf8d7DebaaZ913_jpg" type="Sprite2D" unique_id=42769295]
+position = Vector2(578.12164, 325.5)
+scale = Vector2(1.258755, 1.2587548)
+texture = ExtResource("1_6x30t")
+
+[node name="Control" type="Control" parent="." unique_id=624749876]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_5xgbf")
+
+[node name="Panel" type="Panel" parent="Control" unique_id=40655752]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.231
+anchor_top = -0.95300007
+anchor_right = -0.231
+anchor_bottom = -0.95300007
+offset_left = -455.60156
+offset_top = -215.70227
+offset_right = 455.61627
+offset_bottom = 295.91434
+theme = ExtResource("2_e0mif")
+
+[node name="Label" type="Label" parent="Control/Panel" unique_id=14173707]
+layout_mode = 0
+offset_left = 36.544044
+offset_top = 19.066462
+offset_right = 889.54407
+offset_bottom = 386.89026
+theme_override_font_sizes/font_size = 100
+text = "потужні дарунки"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Panel" unique_id=1455339265]
+layout_mode = 0
+offset_left = 61.171566
+offset_top = 155.70943
+offset_right = 306.17157
+offset_bottom = 509.7094
+
+[node name="Label" type="Label" parent="Control/Panel/VBoxContainer" unique_id=1200953411]
+layout_mode = 2
+text = "ПОТУЖНОСТЬ"
+
+[node name="Button" type="Button" parent="Control/Panel/VBoxContainer" unique_id=1501764940]
+layout_mode = 2
+text = "100"
+metadata/number = 1
+
+[node name="Button2" type="Button" parent="Control/Panel/VBoxContainer" unique_id=1730639847]
+layout_mode = 2
+text = "200"
+
+[node name="Button3" type="Button" parent="Control/Panel/VBoxContainer" unique_id=950924680]
+layout_mode = 2
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/VBoxContainer" unique_id=2126136225]
+layout_mode = 2
+text = "400"
+
+[node name="Button5" type="Button" parent="Control/Panel/VBoxContainer" unique_id=1800779538]
+layout_mode = 2
+text = "500"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Control/Panel" unique_id=103813892]
+layout_mode = 0
+offset_left = 375.76804
+offset_top = 155.70944
+offset_right = 516.76807
+offset_bottom = 509.70944
+
+[node name="Label" type="Label" parent="Control/Panel/VBoxContainer2" unique_id=220701586]
+layout_mode = 2
+text = "БАХМУТ"
+
+[node name="Button" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=2008311584]
+layout_mode = 2
+text = "100"
+
+[node name="Button2" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=735256974]
+layout_mode = 2
+text = "200"
+
+[node name="Button3" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=1776076633]
+layout_mode = 2
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=795946148]
+layout_mode = 2
+text = "400"
+
+[node name="Button5" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=1458510636]
+layout_mode = 2
+text = "500"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="Control/Panel" unique_id=2114603508]
+layout_mode = 0
+offset_left = 598.2102
+offset_top = 155.70947
+offset_right = 851.63525
+offset_bottom = 509.70947
+
+[node name="Label" type="Label" parent="Control/Panel/VBoxContainer3" unique_id=943267913]
+layout_mode = 2
+text = "ПОТУЖНА ЇЖА"
+
+[node name="Button" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=1875139615]
+layout_mode = 2
+text = "100"
+
+[node name="Button2" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=666455722]
+layout_mode = 2
+text = "200"
+
+[node name="Button3" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=646517256]
+layout_mode = 2
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=623692532]
+layout_mode = 2
+text = "400"
+
+[node name="Button5" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=1937962303]
+layout_mode = 2
+text = "500"
+
+[node name="Panel2" type="Panel" parent="Control" unique_id=1593195271]
+visible = false
+layout_mode = 0
+offset_left = -455.30835
+offset_top = -106.0572
+offset_right = 452.7317
+offset_bottom = 251.43896
+theme = ExtResource("2_e0mif")
+theme_override_styles/panel = SubResource("StyleBoxTexture_th4qr")
+
+[node name="Label" type="Label" parent="Control/Panel2" unique_id=436220381]
+layout_mode = 0
+offset_left = 75.4714
+offset_top = 17.477587
+offset_right = 850.4714
+offset_bottom = 179.5425
+text = "Питання 0.hibbyjguhh"
+
+[node name="LineEdit" type="LineEdit" parent="Control/Panel2" unique_id=257943469]
+layout_mode = 0
+offset_left = 112.809875
+offset_top = 186.69244
+offset_right = 795.23016
+offset_bottom = 262.95825
+
+[node name="Button" type="Button" parent="Control/Panel2" unique_id=36595401]
+layout_mode = 0
+offset_left = 342.40182
+offset_top = 278.05258
+offset_right = 538.40186
+offset_bottom = 335.05258
+text = "Відповісти"
+
+[connection signal="pressed" from="Control/Panel/VBoxContainer/Button" to="Control" method="_vopros" flags=18]
+[connection signal="pressed" from="Control/Panel2/Button" to="Control" method="_patygno"]
